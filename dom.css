@@ -1,0 +1,79 @@
+.xyz{
+
+    border: 1px solid black;
+height: 25vh;
+width: 30%;
+margin-top: 10px;
+
+}
+.boxx{
+    border: 1px solid rgba(255, 217, 0, 0.348);
+    height: 30vh;
+    width: 40%;
+    margin-top: 20px;
+
+}
+.nn{
+    border: 1px solid black;
+    height: 30vh;
+    width: 40%;
+    /* margin-top: 20px; */
+    background-image:url('2.png') ;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+#box6{
+    width: 100%;
+    border: 1px solid black;
+height: 100vh;
+display:flex;
+align-items: center;
+flex-direction:column;
+/* padding-top: 40px ; */
+}
+.box7{
+height: 100vh;
+width: 80%;
+display: flex;
+justify-content: center;
+gap: 10px;
+padding-top: 10px ;
+}
+#img1{
+ border: 1px solid black;
+    height: 30vh;
+    width: 40%;
+    /* margin-top: 20px; */
+    background-image:url('1.png') ;
+ 
+
+/*background-image:url("1.png") ;*/
+
+
+}
+#task{
+padding-left: 30%;
+
+
+
+}
+#task1{
+padding-left: 20%;
+
+
+
+}
+#datee{
+border: 1px solid rgba(0, 0, 0, 0);
+height: 10vh;
+background-color: rgb(107, 107, 223);
+border-radius: 10px;
+width: 20%;
+
+}
+#datee:hover{
+
+background-color: rgb(47, 47, 120);
+
+}
